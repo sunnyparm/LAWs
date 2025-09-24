@@ -1,0 +1,32 @@
+# GUI 및 데이터 처리 필수 패키지
+matplotlib==3.9.2
+networkx==3.3
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.2
+scipy==1.13.1
+openpyxl==3.1.5
+xlrd==2.0.1
+
+# 한국어 NLP 처리
+konlpy==0.6.0
+mecab-python3==1.0.9
+JPype1==1.5.0
+
+# 시각화 및 이미지 처리
+Pillow==10.4.0
+wordcloud==1.9.3
+
+# 기타 유틸리티
+python-dateutil==2.9.0.post1
+pytz==2024.1
+packaging==24.1
+six==1.16.0
+threadpoolctl==3.5.0
+typing_extensions==4.12.2
+
+# 개발 도구 (선택사항)
+flake8==7.1.1
+pycodestyle==2.12.1
+pyflakes==3.2.0
+mccabe==0.7.0

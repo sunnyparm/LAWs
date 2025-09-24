@@ -1,0 +1,31 @@
+---
+description: 시각화 및 네트워크 분석 관련 규칙
+---
+
+# 시각화 및 네트워크 분석 가이드
+
+## 네트워크 시각화
+- NetworkX를 사용한 그래프 생성
+- 코사인 유사도를 가중치로 사용
+- Spring layout으로 노드 배치
+
+## matplotlib 설정
+- 한글 폰트: 'Malgun Gothic' (Windows)
+- 마이너스 기호 깨짐 방지: `axes.unicode_minus = False`
+- 플라즈마 컬러맵 사용
+
+## 노드 및 간선 스타일링
+- 노드 크기: betweenness centrality 기반
+- 노드 색상: degree centrality 기반
+- 간선 두께: 유사도 가중치 기반
+- 간선 색상: 유사도 값 기반
+
+## 이미지 저장
+- 고해상도 PNG 형식
+- 투명 배경 사용
+- 정적 파일 디렉토리에 저장
+
+## GUI 시각화
+- FigureCanvasTkAgg 사용
+- 실시간 업데이트 지원
+- 적절한 크기 조정
